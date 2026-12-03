@@ -30,8 +30,9 @@ jadwal_matakuliah_for_noctalia/
 ```
 
 ## Instalasi
-
-1. Clone repositori ini ke direktori plugin Noctalia:
+1. Install noctalia dari website https://noctalia.dev/
+2. Jalankan noctalia
+3. Clone repositori ini ke direktori plugin Noctalia:
 
    ```bash
    git clone https://github.com/bivanoid/jadwal_matakuliah_for_noctalia.git \
@@ -40,8 +41,8 @@ jadwal_matakuliah_for_noctalia/
 
    > Sesuaikan path dengan lokasi direktori plugin pada instalasi Noctalia kamu.
 
-2. Restart Noctalia Shell.
-3. Aktifkan plugin lewat pengaturan Noctalia, lalu tambahkan widget ke bar.
+4. Restart Noctalia Shell.
+5. Aktifkan plugin lewat pengaturan Noctalia, lalu tambahkan widget ke bar.
 
 ## Konfigurasi Jadwal
 
