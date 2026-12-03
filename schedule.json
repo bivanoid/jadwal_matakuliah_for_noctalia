@@ -1,0 +1,30 @@
+{
+  "mon": [
+    { "start": "07:00", "end": "09:30", "name": "Pemodelan Perangkat Lunak", "abbr": "PmPL",
+      "class": "Reguler P1", "room": "6102", "lecturer": "Ilham Putra Ariatama S.Kom., M.Kom." },
+    { "start": "10:00", "end": "12:30", "name": "Arsitektur Industri", "abbr": "AI",
+      "class": "Reguler P1", "room": "Computer Laboratory 2", "lecturer": "Said Hirzi Hadi S.Kom., M.Eng" }
+  ],
+  "tue": [
+    { "start": "10:00", "end": "12:30", "name": "Jaringan Komunikasi Data", "abbr": "JARKOM",
+      "class": "Reguler P1", "room": "Computer Laboratory 3",
+      "lecturer": "Wisnu Wendanto S.Kom., M.Kom & Bagas Dwi Yulianto S.Kom., M.Kom" }
+  ],
+  "wed": [
+    { "start": "07:50", "end": "09:30", "name": "Interaksi Manusia dan Komputer", "abbr": "IMK",
+      "class": "Reguler P1", "room": "6102", "lecturer": "Ilham Putra Ariatama S.Kom., M.Kom." },
+    { "start": "10:00", "end": "12:30", "name": "Proses Perangkat Lunak", "abbr": "PsPL",
+      "class": "Reguler P1", "room": "6203", "lecturer": "Aldian Umbu Tamu Ama" }
+  ],
+  "thu": [
+    { "start": "07:00", "end": "09:30", "name": "Pemrograman Berorientasi Objek", "abbr": "PBO",
+      "class": "Reguler P1", "room": "Computer Laboratory 3", "lecturer": "Ilham Putra Ariatama S.Kom., M.Kom." },
+    { "start": "10:00", "end": "12:30", "name": "Pemrograman Web Lanjut", "abbr": "PWL",
+      "class": "Reguler P1", "room": "Computer Laboratory 1", "lecturer": "Wisnu Wendanto S.Kom., M.Kom" },
+    { "start": "13:00", "end": "15:30", "name": "Pengembangan Kepribadian UPITRA DNA", "abbr": "DNA",
+      "class": "Reguler P5", "room": "Auditorium", "lecturer": "Imanuel Zega S.Kom., M.Kom." }
+  ],
+  "fri": [],
+  "sat": [],
+  "sun": []
+}

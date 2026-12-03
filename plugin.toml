@@ -1,0 +1,21 @@
+id = "namamu/jadwal-kuliah"
+name = "Jadwal Kuliah"
+version = "1.0.0"
+plugin_api = 3
+author = "namamu"
+icon = "calendar"
+description = "Jadwal kuliah di bar, dengan panel jadwal hari ini."
+tags = ["schedule", "kuliah"]
+
+[[widget]]
+id = "bar"
+entry = "widget.luau"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 560
+height = 480
+placement = "floating"
+position = "center"
+open_near_click = false
